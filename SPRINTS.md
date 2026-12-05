@@ -1,0 +1,8 @@
+# Sprints
+## Sprint 1 — fictional wayfinding (in progress)
+Acceptance: 12 booths, exact booth search before fuzzy, map selection and share links, independent directory, mobile layout, static deployment, data validation and CI. Results: production build passed; five importer tests and two Chromium browser tests passed (390px and 1440px); exact search, selection, deep link, category search, image failure and no horizontal overflow checked. Vite upgraded to 7.3.8; npm audit reports zero vulnerabilities. Badge check passed. Vercel and visual review pending.
+## Sprint 2 — Tampa
+Obtain authorization; confirm one section and directory, spot-check locations, test phone and slow network, keep fictional fixture.
+## Sprint 3 — organizer editing
+Only if CSV workflow is too slow. Authenticated editing and explicit publication; portable Postgres if needed. Notify owner before new Supabase project.
+

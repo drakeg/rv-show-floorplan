@@ -1,0 +1,165 @@
+{
+  "event": {
+    "name": "RV Expo Demo",
+    "label": "Fictional demonstration \u00b7 Not an actual event",
+    "updated": "2026-12-05",
+    "color": "#155b53"
+  },
+  "halls": [
+    {
+      "id": "demo",
+      "name": "Demo Hall",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/demo.svg"
+    }
+  ],
+  "booths": [
+    {
+      "id": "B01",
+      "hall": "demo",
+      "x": 130.0,
+      "y": 105.0
+    },
+    {
+      "id": "B02",
+      "hall": "demo",
+      "x": 310.0,
+      "y": 105.0
+    },
+    {
+      "id": "B03",
+      "hall": "demo",
+      "x": 490.0,
+      "y": 105.0
+    },
+    {
+      "id": "B04",
+      "hall": "demo",
+      "x": 670.0,
+      "y": 105.0
+    },
+    {
+      "id": "B05",
+      "hall": "demo",
+      "x": 130.0,
+      "y": 245.0
+    },
+    {
+      "id": "B06",
+      "hall": "demo",
+      "x": 310.0,
+      "y": 245.0
+    },
+    {
+      "id": "B07",
+      "hall": "demo",
+      "x": 490.0,
+      "y": 245.0
+    },
+    {
+      "id": "B08",
+      "hall": "demo",
+      "x": 670.0,
+      "y": 245.0
+    },
+    {
+      "id": "B09",
+      "hall": "demo",
+      "x": 130.0,
+      "y": 385.0
+    },
+    {
+      "id": "B10",
+      "hall": "demo",
+      "x": 310.0,
+      "y": 385.0
+    },
+    {
+      "id": "B11",
+      "hall": "demo",
+      "x": 490.0,
+      "y": 385.0
+    },
+    {
+      "id": "B12",
+      "hall": "demo",
+      "x": 670.0,
+      "y": 385.0
+    }
+  ],
+  "exhibitors": [
+    {
+      "name": "Pine Trail RV",
+      "dealer": "Pine Trail Dealer",
+      "category": "Fifth wheels",
+      "booth_id": "B01"
+    },
+    {
+      "name": "Sunward Power",
+      "dealer": "",
+      "category": "Solar",
+      "booth_id": "B02"
+    },
+    {
+      "name": "Cedar Road Coaches",
+      "dealer": "Cedar Road Dealer",
+      "category": "Class A",
+      "booth_id": "B03"
+    },
+    {
+      "name": "Camp Lantern",
+      "dealer": "",
+      "category": "Accessories",
+      "booth_id": "B04"
+    },
+    {
+      "name": "Riverbend RV",
+      "dealer": "Riverbend Dealer",
+      "category": "Toy haulers",
+      "booth_id": "B05"
+    },
+    {
+      "name": "Horizon Hitch",
+      "dealer": "",
+      "category": "Towing",
+      "booth_id": "B06"
+    },
+    {
+      "name": "Blue Spruce Campgrounds",
+      "dealer": "",
+      "category": "Campgrounds",
+      "booth_id": "B07"
+    },
+    {
+      "name": "Trail Water Systems",
+      "dealer": "",
+      "category": "Water filtration",
+      "booth_id": "B08"
+    },
+    {
+      "name": "Maple Motorhomes",
+      "dealer": "Maple Dealer",
+      "category": "Class C",
+      "booth_id": "B09"
+    },
+    {
+      "name": "Open Road Tires",
+      "dealer": "",
+      "category": "Tires",
+      "booth_id": "B10"
+    },
+    {
+      "name": "Juniper Outdoors",
+      "dealer": "",
+      "category": "Camping gear",
+      "booth_id": "B11"
+    },
+    {
+      "name": "Silver Creek Service",
+      "dealer": "",
+      "category": "RV repair",
+      "booth_id": "B12"
+    }
+  ]
+}
