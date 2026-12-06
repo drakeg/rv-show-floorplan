@@ -18,3 +18,6 @@ Removed decorative branding and numbering; neutral map workspace, contextual boo
 
 ## Sprint 2d — responsive cartography
 Added zoom-dependent markers, collision suppression, resize observer, map legend and new visitor guide styling. Five importer and nine browser tests passed locally; hosted and manual visual review pending.
+
+## Sprint 3 — global discovery (implementation started)
+Global search across map areas, category and area filters, local saved exhibitors. CI pending. Next: event registry, hierarchical areas, sourced Tampa data, model facets, itinerary, offline and organizer roles. No unverified coordinates or model inventory.
