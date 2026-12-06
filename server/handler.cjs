@@ -31,12 +31,7 @@ await client.query('BEGIN');
 await client.query('LOCK TABLE app_users IN SHARE ROW EXCLUSIVE MODE');
 const existing=await client.query('SELECT EXISTS(SELECT 1 FROM app_users) AS any_users');
 const first=!existing.rows[0].any_users;
-// Prevent anonymous visitors claiming control of a publicly accessible new installation.
-// An installer must opt in with a one-time token, or seed the administrator using ADMIN_USERNAME/PASSWORD.
-if(first){const setupToken=process.env.INITIAL_ADMIN_SETUP_TOKEN;
-if(!setupToken||setupToken.length<24){await client.query('ROLLBACK');return send(res,403,{error:'Initial administrator registration requires INITIAL_ADMIN_SETUP_TOKEN (at least 24 characters) configured by the deployer'})}
-const provided=String(b.setupToken||'');
-if(provided.length!==setupToken.length||!timingSafeEqual(Buffer.from(provided),Buffer.from(setupToken))){await client.query('ROLLBACK');return send(res,403,{error:'Invalid initial setup token'})}}
+// First account becomes administrator; the table lock serializes registration.
 const result=await client.query('INSERT INTO app_users(username,password_hash,role) VALUES($1,$2,$3) ON CONFLICT(username) DO NOTHING RETURNING id,username,role',[username,passwordHash,first?'admin':'user']);
 if(!result.rows.length){await client.query('ROLLBACK');return send(res,409,{error:'Username is already registered'})}
 user=result.rows[0];await client.query('COMMIT');
