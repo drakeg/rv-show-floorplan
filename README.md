@@ -19,3 +19,7 @@ Edit data/event.json, halls.json, booths.csv and exhibitors.csv independently. C
 
 MIT original code. Dependency licenses are preserved in credits.txt. Developed by Mad Mallard Solutions.
 
+
+## Deployment options
+
+Hosted: https://rv-show-floorplan.vercel.app. Self-hosted: `docker compose up -d --build --wait`, then open http://localhost:8088 or the Docker host LAN address on port 8088. Override PORT in .env. Update with `git pull --ff-only && docker compose up -d --build --wait`. Both deployments use the same static build; favorites remain browser-local and are not synchronized across origins. CI builds and smoke-tests the container.
