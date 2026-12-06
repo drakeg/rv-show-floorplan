@@ -27,3 +27,6 @@ Added event selection, isolated datasets, hierarchical area metadata and prelimi
 
 ## Sprint 5 — fictional multi-area campus
 27 exhibitors across four areas, original schematic maps, cross-area search and deep-link regression. Build, five importer and twelve browser tests passed locally.
+
+## Stable map navigation
+Preserve zoom and directory scroll, restore per-area view, fit only on first reveal, clickable polygon footprints and irregular boundaries. Build, 5 importer and 13 browser tests passed.

@@ -13,7 +13,25 @@
       "height": 500,
       "image": "./maps/demo.svg",
       "kind": "indoor",
-      "parent": "grounds"
+      "parent": "grounds",
+      "footprint": [
+        [
+          40,
+          75
+        ],
+        [
+          250,
+          75
+        ],
+        [
+          250,
+          285
+        ],
+        [
+          40,
+          285
+        ]
+      ]
     },
     {
       "id": "grounds",
@@ -21,7 +39,33 @@
       "kind": "outdoor",
       "width": 800,
       "height": 500,
-      "image": "./maps/campus.svg"
+      "image": "./maps/campus.svg",
+      "boundary": [
+        [
+          15,
+          65
+        ],
+        [
+          780,
+          65
+        ],
+        [
+          780,
+          460
+        ],
+        [
+          520,
+          460
+        ],
+        [
+          520,
+          490
+        ],
+        [
+          15,
+          490
+        ]
+      ]
     },
     {
       "id": "hall-b",
@@ -30,7 +74,25 @@
       "parent": "grounds",
       "width": 800,
       "height": 500,
-      "image": "./maps/hall-b.svg"
+      "image": "./maps/hall-b.svg",
+      "footprint": [
+        [
+          295,
+          75
+        ],
+        [
+          505,
+          75
+        ],
+        [
+          505,
+          285
+        ],
+        [
+          295,
+          285
+        ]
+      ]
     },
     {
       "id": "outdoor",
@@ -39,7 +101,59 @@
       "parent": "grounds",
       "width": 800,
       "height": 500,
-      "image": "./maps/outdoor.svg"
+      "image": "./maps/outdoor.svg",
+      "footprint": [
+        [
+          550,
+          75
+        ],
+        [
+          760,
+          75
+        ],
+        [
+          760,
+          285
+        ],
+        [
+          660,
+          285
+        ],
+        [
+          660,
+          235
+        ],
+        [
+          550,
+          235
+        ]
+      ],
+      "boundary": [
+        [
+          30,
+          45
+        ],
+        [
+          770,
+          45
+        ],
+        [
+          770,
+          455
+        ],
+        [
+          300,
+          455
+        ],
+        [
+          300,
+          425
+        ],
+        [
+          30,
+          425
+        ]
+      ]
     }
   ],
   "booths": [
