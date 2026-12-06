@@ -15,3 +15,6 @@ Replaced generic card styling with flat editorial directory, numbered sections, 
 
 ## Sprint 2c — anti-template refinement
 Removed decorative branding and numbering; neutral map workspace, contextual booth details and permalink, documented DESIGN.md. Five importer and eight browser tests passed. Visual inspection and hosted checks pending.
+
+## Sprint 2d — responsive cartography
+Added zoom-dependent markers, collision suppression, resize observer, map legend and new visitor guide styling. Five importer and nine browser tests passed locally; hosted and manual visual review pending.
