@@ -33,3 +33,20 @@ footer{font-size:12px;color:var(--muted);line-height:1.6}.view-switch{display:no
 :focus-visible{outline:3px solid #a45c00;outline-offset:2px}
 @media(max-width:800px){.masthead{padding:14px 16px}.event-mark{width:38px;height:38px;font-size:29px}.edition,.intro span{display:none}main{padding:18px 16px}.intro{margin-bottom:14px}.controls{grid-template-columns:minmax(0,1fr) 110px;margin-bottom:12px}.layout{display:block}.view-switch{display:flex;border-bottom:2px solid var(--ink);margin-bottom:14px}.view-switch button{flex:1;border:0;background:transparent;min-height:48px;font-weight:bold}.view-switch button[aria-pressed=true]{background:var(--ink);color:white}.layout[data-view=directory] .map-panel,.layout[data-view=map] .directory{display:none}.directory,.map-panel{border-top:0}#map{height:clamp(290px,52vh,500px)}footer{padding:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Product-specific map workspace, not marketing chrome. */
+:root{--paper:#fff;--ink:#20272b;--line:#d9dfe2;--muted:#4f5b62;--signal:#f6cf55;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif}
+header{background:white;color:var(--ink);border-bottom:1px solid var(--line)}
+.masthead{padding:18px 24px;border-left:5px solid var(--accent)}
+h1{font-size:25px;letter-spacing:-.035em}header p{color:var(--muted)}
+main{padding:20px 24px}.controls{margin-bottom:18px}input,select{border-radius:5px;border-color:#929da3}
+.layout{gap:0;grid-template-columns:minmax(290px, .75fr) minmax(0,1.6fr);border:1px solid var(--line)}
+.directory,.map-panel{border:0}.directory{border-right:1px solid var(--line)}
+.section-head{padding:0 16px;min-height:56px;background:#f6f8f9}.section-head button{border-radius:4px;background:white}
+#map{background:#edf1f3;border:0;height:clamp(400px,68vh,720px)}
+#results{max-height:clamp(400px,68vh,720px);overflow:auto}
+.result-main{padding:10px 16px;gap:16px}.code{border:0;min-width:48px;text-align:left;padding:0;color:var(--accent)}
+.result-main:hover{background:#f1f5f6}.result-main[aria-pressed=true]{background:#fff2c5;box-shadow:inset 4px 0 var(--accent)}
+.map-detail{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
+#map-status{padding:0;border:0;font-weight:600}#selected-link{font-size:13px;white-space:nowrap;padding:8px 0}
+@media(max-width:800px){.masthead{padding:12px 16px}h1{font-size:22px}main{padding:14px 12px}.layout{border:0}.directory{border:0}.section-head{padding:0 8px;background:white}.view-switch{border-bottom:1px solid var(--line)}.view-switch button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:inset 0 -3px var(--accent)}#results{max-height:none;overflow:visible}#map{height:clamp(320px,55vh,550px)}.result-main{padding:10px 8px}.map-detail{padding:12px 8px}}
