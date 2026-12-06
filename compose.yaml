@@ -1,0 +1,6 @@
+services:
+  floorplan:
+    build: .
+    ports:
+      - "${PORT:-8088}:80"
+
