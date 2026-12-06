@@ -21,3 +21,6 @@ Added zoom-dependent markers, collision suppression, resize observer, map legend
 
 ## Sprint 3 — global discovery (implementation started)
 Global search across map areas, category and area filters, local saved exhibitors. CI pending. Next: event registry, hierarchical areas, sourced Tampa data, model facets, itinerary, offline and organizer roles. No unverified coordinates or model inventory.
+
+## Sprint 4 — event registry
+Added event selection, isolated datasets, hierarchical area metadata and preliminary Tampa/Hershey entries. No invented booth positions. CI pending; source verification, geographic maps and actual exhibitor import remain open.
