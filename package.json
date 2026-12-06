@@ -8,7 +8,7 @@
   },
   "scripts": {
     "test": "python3 -m unittest discover -s scripts && node --test server/validate.test.cjs && playwright test",
-    "build": "python3 scripts/import.py && vite build",
+    "build": "python3 scripts/import.py && vite build && cat style.css admin.css > dist/admin-shared.css",
     "dev": "python3 scripts/import.py && vite --host 0.0.0.0"
   },
   "repository": {
