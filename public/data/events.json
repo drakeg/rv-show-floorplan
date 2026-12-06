@@ -1,0 +1,17 @@
+[
+  {
+    "id": "demo",
+    "name": "RV Expo Demo",
+    "dataset": "./data/show.json"
+  },
+  {
+    "id": "tampa-2027",
+    "name": "Florida RV SuperShow 2027",
+    "dataset": "./data/tampa-2027.json"
+  },
+  {
+    "id": "hershey-2027",
+    "name": "Hershey RV Show 2027",
+    "dataset": "./data/hershey-2027.json"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "event": {
+    "name": "Florida RV SuperShow 2027",
+    "label": "January 13–17, 2027 · Florida State Fairgrounds · Preliminary guide; locations pending",
+    "updated": "2026-12-06",
+    "color": "#155b53",
+    "source": "https://www.frvta.org/show/florida-rv-supershow/"
+  },
+  "halls": [
+    {
+      "id": "grounds",
+      "name": "Fairgrounds overview",
+      "kind": "outdoor",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    },
+    {
+      "id": "suppliers",
+      "name": "Indoor supplier exhibits (details pending)",
+      "kind": "indoor",
+      "parent": "grounds",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    },
+    {
+      "id": "rv-displays",
+      "name": "RV display areas (details pending)",
+      "kind": "outdoor",
+      "parent": "grounds",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    }
+  ],
+  "booths": [],
+  "exhibitors": []
+}
