@@ -1,0 +1,41 @@
+import {test,expect} from '@playwright/test';
+test('visual builder creates and publishes a new event without JSON editing',async({page})=>{
+ const data={event:{name:'Demo'},halls:[{id:'hall',name:'Hall',width:800,height:500,image:'/maps/blank.svg'}],booths:[],exhibitors:[]};
+ const events={demo:data};let published;
+ await page.route('**/api/v1/**',async route=>{
+  const path=new URL(route.request().url()).pathname.replace('/api/v1/','');
+  let json;
+  if(path==='session')json={username:'organizer',role:'admin'};
+  else if(path==='events')json=Object.keys(events).map(id=>({id,name:events[id].event.name}));
+  else if(path.startsWith('events/')){const id=path.slice(7);if(route.request().method()==='PUT'){published=route.request().postDataJSON();events[id]=published;json={ok:true};}else json=events[id];}
+  else json={};
+  await route.fulfill({json});
+ });
+ await page.goto('/admin.html');
+ await expect(page.locator('#editor')).toBeVisible();
+ await page.locator('#new-event').click();
+ await page.locator('#id').fill('test-event');
+ await page.locator('#event-name').fill('Fictional Expo');
+ await page.locator('#apply-event').click();
+ await page.locator('#area-id').fill('hall-a');
+ await page.locator('#area-name').fill('Hall A');
+ await page.locator('#apply-area').click();
+ await page.locator('#booth-id').fill('A1');
+ await page.locator('#builder-map').click({position:{x:100,y:80}});
+ await page.locator('#apply-booth').click();
+ await expect(page.locator('[data-booth="A1"]')).toBeVisible();
+ await page.locator('#exhibitor-name').fill('Fictional RV');
+ await page.locator('#exhibitor-booth').selectOption('A1');
+ await page.locator('#apply-exhibitor').click();
+ await page.locator('#remove-booth').click();
+ await expect(page.locator('#builder-status')).toContainText('Unassign exhibitors');
+ await page.locator('#save').click();
+ await expect(page.locator('#status')).toHaveText('Event published');
+ expect(published.event.name).toBe('Fictional Expo');
+ expect(published.booths[0].hall).toBe('hall-a');
+ expect(published.exhibitors[0].booth_id).toBe('A1');
+ await expect(page.locator('#events')).toHaveValue('test-event');
+ await page.locator('#advanced-editor summary').click();
+ await expect(page.locator('#data')).toBeVisible();
+ expect(JSON.parse(await page.locator('#data').inputValue()).booths[0].id).toBe('A1');
+});
