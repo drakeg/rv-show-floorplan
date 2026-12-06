@@ -1,7 +1,7 @@
 # RV Show Floorplan
 
 <!-- madmallard-badges:start -->
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?logo=docker&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?logo=docker&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
 [![ci](https://github.com/drakeg/rv-show-floorplan/actions/workflows/ci.yml/badge.svg)](https://github.com/drakeg/rv-show-floorplan/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/drakeg/rv-show-floorplan)](https://github.com/drakeg/rv-show-floorplan/blob/HEAD/LICENSE) [![Issues](https://img.shields.io/github/issues/drakeg/rv-show-floorplan)](https://github.com/drakeg/rv-show-floorplan/issues) [![Pull requests](https://img.shields.io/github/issues-pr/drakeg/rv-show-floorplan)](https://github.com/drakeg/rv-show-floorplan/pulls)
 <!-- madmallard-badges:end -->
