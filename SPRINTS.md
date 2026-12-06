@@ -6,3 +6,6 @@ Obtain authorization; confirm one section and directory, spot-check locations, t
 ## Sprint 3 — organizer editing
 Only if CSV workflow is too slow. Authenticated editing and explicit publication; portable Postgres if needed. Notify owner before new Supabase project.
 
+
+## Sprint 2a — attendee interface refinement
+MengTo iterate-until-verified: directory-first phone layout, explicit map/directory switch, automatic map reveal on booth selection, larger zoom controls, compact hierarchy. Local build and five importer plus three browser tests passed. Screenshot visual inspection and remote preview verification outstanding. Tampa reuse permission remains unresolved.
