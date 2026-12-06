@@ -5,13 +5,12 @@ Public read endpoints: GET /api/v1/events, GET /api/v1/events/{id}, and GET /api
 ## Account access
 
 - GET /api/v1/registration-status returns `firstAccountAvailable`.
-- POST /api/v1/register accepts JSON `username`, `password`, and, **only for an empty user database**, `setupToken`. Usernames use 3–50 letters, digits, dots, underscores or hyphens. Passwords must be 12–1024 characters.
-- The first registration becomes an administrator **only when** `INITIAL_ADMIN_SETUP_TOKEN` is set by the deployer to at least 24 characters and matches the supplied setup token. Without that setting, anonymous first-admin signup is disabled. This prevents a visitor from claiming an unconfigured public installation.
-- Later registrations create ordinary `user` accounts, irrespective of any setup token sent. The database transaction locks the user table to prevent simultaneous first-account administrator creation.
+- POST /api/v1/register accepts JSON `username`, `password`. Usernames use 3–50 letters, digits, dots, underscores or hyphens. Passwords must be 12–1024 characters.
+- The first registration on an empty database becomes administrator. Keep a new installation private until the intended administrator registers, or provision an administrator before public exposure.
+- Later registrations create ordinary `user` accounts, regardless of submitted role fields. The database transaction locks the user table to prevent simultaneous first-account administrator creation.
 - Existing installations are preserved. The role migration defaults previously created accounts to `admin` to retain their existing permissions.
 - POST /api/v1/login returns an HttpOnly session cookie. GET /api/v1/session returns the authenticated username and role. POST /api/v1/logout invalidates the session.
 - `ADMIN_USERNAME` and `ADMIN_PASSWORD` remain supported for deployment bootstrap; when provided, the seeded account is an administrator. Remove them after initial provisioning if no longer needed, since they are not user-facing configuration.
-- The initial setup token is a **deployment secret**, not a public client setting. Generate a unique random value and set it as `INITIAL_ADMIN_SETUP_TOKEN` only in the deployment environment. No token is stored in source control. After administrator setup, remove it. Do not reuse it across projects.
 
 ## Administration
 
