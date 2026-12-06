@@ -50,3 +50,15 @@ main{padding:20px 24px}.controls{margin-bottom:18px}input,select{border-radius:5
 .map-detail{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:1px solid var(--line)}
 #map-status{padding:0;border:0;font-weight:600}#selected-link{font-size:13px;white-space:nowrap;padding:8px 0}
 @media(max-width:800px){.masthead{padding:12px 16px}h1{font-size:22px}main{padding:14px 12px}.layout{border:0}.directory{border:0}.section-head{padding:0 8px;background:white}.view-switch{border-bottom:1px solid var(--line)}.view-switch button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:inset 0 -3px var(--accent)}#results{max-height:none;overflow:visible}#map{height:clamp(320px,55vh,550px)}.result-main{padding:10px 8px}.map-detail{padding:12px 8px}}
+
+/* Cartography-led visitor guide. */
+:root{--paper:#f4f7f9;--ink:#142e40;--line:#d5e0e6;--muted:#455e6d;--signal:#ffcf64}
+header{background:#142e40;color:white;border:0}.masthead{border:0;gap:16px;padding:22px 28px}.venue-icon{color:#ffcf64;display:flex;flex:none}header p{color:#dce8ef}h1{font-size:30px}
+main{padding:24px 28px}.controls{background:white;padding:16px;border:1px solid var(--line);border-radius:12px;margin-bottom:20px}.controls label{font-size:13px}input,select{border-radius:7px}
+.layout{background:white;border-radius:12px;overflow:hidden;box-shadow:0 6px 24px #142e400b;grid-template-columns:minmax(280px,.72fr) minmax(0,1.6fr)}
+.section-head{background:white;padding:0 20px;min-height:64px}.section-head h2{font-size:19px}.section-head button{border-radius:6px}
+#map{background:#e3ebf0}.map-key{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px 16px;font-size:12px;color:var(--muted);background:#f7fafb}.map-key span{display:flex;align-items:center;gap:6px}.map-key i{width:12px;height:12px;background:var(--accent);border-radius:3px}.map-key i.key-selected{background:var(--signal);border:1px solid var(--ink)}
+.booth-marker{border-radius:5px;box-shadow:0 1px 4px #142e4033}.booth-marker.compact{background:transparent;border:0;box-shadow:none}.booth-marker.compact span{font-size:0;width:14px;height:14px;background:var(--accent);border:2px solid white;border-radius:50%}.booth-marker.occluded{visibility:hidden;pointer-events:none}.booth-marker.active{outline:2px solid var(--signal)}
+.result-main{padding:14px 20px;min-height:72px}.code{background:#eaf1f3;padding:7px;border-radius:5px;text-align:center;font-size:14px}.result-main span strong{font-size:16px}.map-detail{min-height:64px}
+@media(max-width:800px){.masthead{padding:16px}.venue-icon svg{width:32px;height:32px}h1{font-size:23px}main{padding:12px}.controls{padding:12px;margin-bottom:12px}.layout{border:1px solid var(--line)}.view-switch{background:white;border-radius:8px;overflow:hidden}.section-head{padding:0 14px}.result-main{padding:12px 14px}#map{height:clamp(300px,52vh,520px)}.map-key{gap:10px;padding:10px 12px}.map-detail{padding:12px}}
+.booth-marker.compact{width:14px!important;height:14px!important;margin-left:-7px!important;margin-top:-7px!important}
