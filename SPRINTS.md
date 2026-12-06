@@ -24,3 +24,6 @@ Global search across map areas, category and area filters, local saved exhibitor
 
 ## Sprint 4 — event registry
 Added event selection, isolated datasets, hierarchical area metadata and preliminary Tampa/Hershey entries. No invented booth positions. CI pending; source verification, geographic maps and actual exhibitor import remain open.
+
+## Sprint 5 — fictional multi-area campus
+27 exhibitors across four areas, original schematic maps, cross-area search and deep-link regression. Build, five importer and twelve browser tests passed locally.

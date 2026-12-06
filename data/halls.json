@@ -1,1 +1,37 @@
-[{"id":"demo","name":"Demo Hall","width":800,"height":500,"image":"./maps/demo.svg"}]
+[
+  {
+    "id": "demo",
+    "name": "Expo Hall A",
+    "width": 800,
+    "height": 500,
+    "image": "./maps/demo.svg",
+    "kind": "indoor",
+    "parent": "grounds"
+  },
+  {
+    "id": "grounds",
+    "name": "Show grounds",
+    "kind": "outdoor",
+    "width": 800,
+    "height": 500,
+    "image": "./maps/campus.svg"
+  },
+  {
+    "id": "hall-b",
+    "name": "Expo Hall B",
+    "kind": "indoor",
+    "parent": "grounds",
+    "width": 800,
+    "height": 500,
+    "image": "./maps/hall-b.svg"
+  },
+  {
+    "id": "outdoor",
+    "name": "Outdoor RV displays",
+    "kind": "outdoor",
+    "parent": "grounds",
+    "width": 800,
+    "height": 500,
+    "image": "./maps/outdoor.svg"
+  }
+]
