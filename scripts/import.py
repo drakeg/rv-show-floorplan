@@ -7,6 +7,13 @@ def validate(root=ROOT):
     halls=json.loads((data/'halls.json').read_text())
     hallmap={h['id']:h for h in halls}
     if len(hallmap)!=len(halls): raise ValueError('Duplicate hall ID')
+    for h in halls:
+        if h.get('parent') and h['parent'] not in hallmap: raise ValueError('Unknown parent area')
+        for key in ('boundary','footprint'):
+            if key not in h: continue
+            frame=hallmap[h['parent']] if key=='footprint' and h.get('parent') else h
+            points=h[key]
+            if len(points)<3 or any(len(pt)!=2 or not all(isinstance(v,(int,float)) and math.isfinite(v) for v in pt) or not (0<=pt[0]<=frame['width'] and 0<=pt[1]<=frame['height']) for pt in points): raise ValueError('Invalid area polygon')
     def read(name):
         with (data/name).open(newline='',encoding='utf-8-sig') as f: return list(csv.DictReader(f))
     booths=read('booths.csv'); seen=set()
