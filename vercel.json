@@ -4,8 +4,14 @@
   "outputDirectory": "dist",
   "installCommand": "npm ci",
   "functions": {
-    "api/[...route].js": {
+    "api/handler.js": {
       "includeFiles": "public/data/**"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "/api/handler?route=:path*"
+    }
+  ]
 }
