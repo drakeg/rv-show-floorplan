@@ -30,3 +30,6 @@ Added event selection, isolated datasets, hierarchical area metadata and prelimi
 
 ## Stable map navigation
 Preserve zoom and directory scroll, restore per-area view, fit only on first reveal, clickable polygon footprints and irregular boundaries. Build, 5 importer and 13 browser tests passed.
+
+## Sprint 7
+Removed 2026 editions. PostgreSQL-backed admin login, sessions, event editor and read API implemented. Hosted database provisioning and security hardening pending.

@@ -7,5 +7,3 @@ Checked 2026-12-05. Target: 2027 Florida RV SuperShow, public Jan 13–17, indus
 Official page lists interactive map. Complete current exhibitor list and redistribution permission not verified. Do not publish organizer artwork, logo or assignments until authorized and checked. No Tampa assets included. Label future Tampa preview Unofficial unless approved.
 
 
-## Historical editions
-Tampa 2026 official program and Hershey 2026 organizer vendor directory: partial factual assignments, no copied map artwork or invented coordinates.

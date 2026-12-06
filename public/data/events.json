@@ -13,15 +13,5 @@
     "id": "hershey-2027",
     "name": "Hershey RV Show 2027",
     "dataset": "./data/hershey-2027.json"
-  },
-  {
-    "id": "tampa-2026",
-    "name": "Florida RV SuperShow 2026",
-    "dataset": "./data/tampa-2026.json"
-  },
-  {
-    "id": "hershey-2026",
-    "name": "Hershey RV Show 2026",
-    "dataset": "./data/hershey-2026.json"
   }
 ]

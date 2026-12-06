@@ -1,7 +1,7 @@
 import L from 'leaflet';import 'leaflet/dist/leaflet.css';import Fuse from 'fuse.js';import './style.css';
 const $=id=>document.getElementById(id);
 async function start(){
-const events=await fetch('./data/events.json').then(r=>{if(!r.ok)throw Error('Event registry unavailable');return r.json()});const params=new URLSearchParams(location.search);const current=events.find(e=>e.id===params.get('event'))||events[0];for(const e of events)$('event-picker').add(new Option(e.name,e.id));$('event-picker').value=current.id;$('event-picker').onchange=()=>{const u=new URL(location.href);u.searchParams.set('event',$('event-picker').value);u.searchParams.delete('booth');location.assign(u)};
+const events=await fetch('/api/v1/events').then(r=>{if(!r.ok)throw Error();return r.json()}).catch(()=>fetch('./data/events.json').then(r=>r.json()));const params=new URLSearchParams(location.search);const current=events.find(e=>e.id===params.get('event'))||events[0];for(const e of events)$('event-picker').add(new Option(e.name,e.id));$('event-picker').value=current.id;$('event-picker').onchange=()=>{const u=new URL(location.href);u.searchParams.set('event',$('event-picker').value);u.searchParams.delete('booth');location.assign(u)};
 const d=await fetch(current.dataset).then(r=>{if(!r.ok)throw Error('Directory unavailable');return r.json()});
 $('event').textContent=d.event.name;$('status').textContent=d.event.label;$('updated').textContent='Data updated '+d.event.updated;document.title=d.event.name+' · Find a booth';
 document.documentElement.style.setProperty('--accent',d.event.color);
