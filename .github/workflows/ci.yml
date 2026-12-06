@@ -19,5 +19,26 @@ jobs:
 
       - run: docker compose up -d --build --wait
       - run: curl --fail --retry 5 http://localhost:8088/api/v1/events
+      - name: Verify token-free registration and role enforcement
+        run: |
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+          const base = 'http://localhost:8088/api/v1/';
+          async function register(username) {
+            const response = await fetch(base+'register', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password:'ci-password-12345',role:'admin'})});
+            assert.equal(response.status,200);
+            return {user:await response.json(),cookie:response.headers.get('set-cookie').split(';')[0]};
+          }
+          (async()=>{
+            const status = await fetch(base+'registration-status').then(r=>r.json());
+            assert.equal(status.firstAccountAvailable,true);
+            const accounts = await Promise.all([register('ci-first'),register('ci-second')]);
+            assert.deepEqual(accounts.map(a=>a.user.role).sort(),['admin','user']);
+            const ordinary = accounts.find(a=>a.user.role==='user');
+            const denied = await fetch(base+'events/demo',{method:'PUT',headers:{Cookie:ordinary.cookie,'Content-Type':'application/json'},body:'{}'});
+            assert.equal(denied.status,403);
+            assert.equal((await fetch(base+'registration-status').then(r=>r.json())).firstAccountAvailable,false);
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
       - run: docker compose down
         if: always()
