@@ -18,6 +18,6 @@ jobs:
       - run: python3 scripts/badges.py --mode check
 
       - run: docker compose up -d --build --wait
-      - run: curl --fail --retry 5 http://localhost:8088/data/events.json
+      - run: curl --fail --retry 5 http://localhost:8088/api/v1/events
       - run: docker compose down
         if: always()

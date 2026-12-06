@@ -7,7 +7,7 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "python3 -m unittest discover -s scripts && playwright test",
+    "test": "python3 -m unittest discover -s scripts && node --test server/validate.test.cjs && playwright test",
     "build": "python3 scripts/import.py && vite build",
     "dev": "python3 scripts/import.py && vite --host 0.0.0.0"
   },
