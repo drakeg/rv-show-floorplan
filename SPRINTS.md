@@ -37,3 +37,6 @@ Removed 2026 editions. PostgreSQL-backed admin login, sessions, event editor and
 ## Sprint 8 — API validation
 - Validate area hierarchy, polygon bounds, booth coordinates and exhibitor references before saving.
 - Return actionable validation errors and exercise the database API in CI.
+
+## Sprint 9 — token-free registration
+Remove the deployment setup-token requirement from browser and API registration. Preserve serialized first-account administrator assignment and standard roles for later registrations. CI and hosted verification pending.
