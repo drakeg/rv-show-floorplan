@@ -4,3 +4,9 @@ services:
     ports:
       - "${PORT:-8088}:80"
 
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/data/events.json"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
