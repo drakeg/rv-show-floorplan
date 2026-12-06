@@ -1,0 +1,38 @@
+{
+  "event": {
+    "name": "Hershey RV Show 2027",
+    "label": "September 15–19, 2027 · Preliminary guide; locations pending",
+    "updated": "2026-12-06",
+    "color": "#155b53"
+  },
+  "halls": [
+    {
+      "id": "grounds",
+      "name": "Outdoor RV exhibits (details pending)",
+      "kind": "outdoor",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    },
+    {
+      "id": "arena",
+      "name": "Giant Center arena (details pending)",
+      "kind": "indoor",
+      "parent": "grounds",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    },
+    {
+      "id": "hallway",
+      "name": "Indoor hallway (details pending)",
+      "kind": "indoor",
+      "parent": "arena",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg"
+    }
+  ],
+  "booths": [],
+  "exhibitors": []
+}
