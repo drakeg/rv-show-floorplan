@@ -6,7 +6,7 @@ class ImportTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name)
         shutil.copytree(Path(__file__).resolve().parents[1]/'data',self.root/'data')
     def tearDown(self): self.tmp.cleanup()
-    def test_valid(self): self.assertEqual(len(validate(self.root)['booths']),12)
+    def test_valid(self): self.assertEqual(len(validate(self.root)['booths']),27)
     def bad(self,line):
         p=self.root/'data/booths.csv';p.write_text(p.read_text()+line+'\n')
         with self.assertRaises(ValueError): validate(self.root)

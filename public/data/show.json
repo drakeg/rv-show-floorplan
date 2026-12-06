@@ -8,10 +8,38 @@
   "halls": [
     {
       "id": "demo",
-      "name": "Demo Hall",
+      "name": "Expo Hall A",
       "width": 800,
       "height": 500,
-      "image": "./maps/demo.svg"
+      "image": "./maps/demo.svg",
+      "kind": "indoor",
+      "parent": "grounds"
+    },
+    {
+      "id": "grounds",
+      "name": "Show grounds",
+      "kind": "outdoor",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/campus.svg"
+    },
+    {
+      "id": "hall-b",
+      "name": "Expo Hall B",
+      "kind": "indoor",
+      "parent": "grounds",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/hall-b.svg"
+    },
+    {
+      "id": "outdoor",
+      "name": "Outdoor RV displays",
+      "kind": "outdoor",
+      "parent": "grounds",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/outdoor.svg"
     }
   ],
   "booths": [
@@ -86,6 +114,96 @@
       "hall": "demo",
       "x": 670.0,
       "y": 385.0
+    },
+    {
+      "id": "B13",
+      "hall": "grounds",
+      "x": 100.0,
+      "y": 420.0
+    },
+    {
+      "id": "B14",
+      "hall": "grounds",
+      "x": 400.0,
+      "y": 420.0
+    },
+    {
+      "id": "B15",
+      "hall": "grounds",
+      "x": 700.0,
+      "y": 420.0
+    },
+    {
+      "id": "B16",
+      "hall": "hall-b",
+      "x": 150.0,
+      "y": 120.0
+    },
+    {
+      "id": "B17",
+      "hall": "hall-b",
+      "x": 400.0,
+      "y": 120.0
+    },
+    {
+      "id": "B18",
+      "hall": "hall-b",
+      "x": 650.0,
+      "y": 120.0
+    },
+    {
+      "id": "B19",
+      "hall": "hall-b",
+      "x": 150.0,
+      "y": 350.0
+    },
+    {
+      "id": "B20",
+      "hall": "hall-b",
+      "x": 400.0,
+      "y": 350.0
+    },
+    {
+      "id": "B21",
+      "hall": "hall-b",
+      "x": 650.0,
+      "y": 350.0
+    },
+    {
+      "id": "B22",
+      "hall": "outdoor",
+      "x": 150.0,
+      "y": 120.0
+    },
+    {
+      "id": "B23",
+      "hall": "outdoor",
+      "x": 400.0,
+      "y": 120.0
+    },
+    {
+      "id": "B24",
+      "hall": "outdoor",
+      "x": 650.0,
+      "y": 120.0
+    },
+    {
+      "id": "B25",
+      "hall": "outdoor",
+      "x": 150.0,
+      "y": 350.0
+    },
+    {
+      "id": "B26",
+      "hall": "outdoor",
+      "x": 400.0,
+      "y": 350.0
+    },
+    {
+      "id": "B27",
+      "hall": "outdoor",
+      "x": 650.0,
+      "y": 350.0
     }
   ],
   "exhibitors": [
@@ -160,6 +278,96 @@
       "dealer": "",
       "category": "RV repair",
       "booth_id": "B12"
+    },
+    {
+      "name": "Welcome Desk",
+      "dealer": "",
+      "category": "Visitor services",
+      "booth_id": "B13"
+    },
+    {
+      "name": "Food Court",
+      "dealer": "",
+      "category": "Food",
+      "booth_id": "B14"
+    },
+    {
+      "name": "Shuttle Stop",
+      "dealer": "",
+      "category": "Transport",
+      "booth_id": "B15"
+    },
+    {
+      "name": "Northstar Batteries",
+      "dealer": "",
+      "category": "Batteries",
+      "booth_id": "B16"
+    },
+    {
+      "name": "Summit Suspension",
+      "dealer": "",
+      "category": "Suspension",
+      "booth_id": "B17"
+    },
+    {
+      "name": "Meadow Resorts",
+      "dealer": "",
+      "category": "Campgrounds",
+      "booth_id": "B18"
+    },
+    {
+      "name": "Oakline Internet",
+      "dealer": "",
+      "category": "Connectivity",
+      "booth_id": "B19"
+    },
+    {
+      "name": "Evergreen Appliances",
+      "dealer": "",
+      "category": "Appliances",
+      "booth_id": "B20"
+    },
+    {
+      "name": "Canyon Insurance",
+      "dealer": "",
+      "category": "Insurance",
+      "booth_id": "B21"
+    },
+    {
+      "name": "Granite Ridge RV",
+      "dealer": "Granite Dealer",
+      "category": "Fifth wheels",
+      "booth_id": "B22"
+    },
+    {
+      "name": "Aspen Trail Motors",
+      "dealer": "Aspen Dealer",
+      "category": "Class A",
+      "booth_id": "B23"
+    },
+    {
+      "name": "Redwood Haulers",
+      "dealer": "Redwood Dealer",
+      "category": "Toy haulers",
+      "booth_id": "B24"
+    },
+    {
+      "name": "Harbor Vans",
+      "dealer": "Harbor Dealer",
+      "category": "Class B",
+      "booth_id": "B25"
+    },
+    {
+      "name": "Prairie Travel",
+      "dealer": "Prairie Dealer",
+      "category": "Travel trailers",
+      "booth_id": "B26"
+    },
+    {
+      "name": "Timber Coaches",
+      "dealer": "Timber Dealer",
+      "category": "Class C",
+      "booth_id": "B27"
     }
   ]
 }
