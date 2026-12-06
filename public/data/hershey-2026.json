@@ -1,0 +1,130 @@
+{
+  "event": {
+    "name": "Hershey RV Show 2026",
+    "label": "Historical 2026 \u00b7 partial verified directory \u00b7 map positions pending",
+    "updated": "2026-12-06",
+    "color": "#155b53",
+    "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+  },
+  "halls": [
+    {
+      "id": "rink",
+      "name": "Rink",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    },
+    {
+      "id": "concourse",
+      "name": "Concourse",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    },
+    {
+      "id": "outside",
+      "name": "Outside",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "outdoor-rv-displays",
+      "name": "Outdoor RV displays",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    }
+  ],
+  "booths": [],
+  "exhibitors": [
+    {
+      "name": "Harvest Hosts",
+      "booth_id": "012-013",
+      "area": "rink",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Lippert",
+      "booth_id": "070-074",
+      "area": "rink",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Micro-Air",
+      "booth_id": "233",
+      "area": "concourse",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Renogy",
+      "booth_id": "531",
+      "area": "outside",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Eco Battery",
+      "booth_id": "567",
+      "area": "outside",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "MORryde",
+      "booth_id": "287-292",
+      "area": "concourse",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "MORryde",
+      "booth_id": "538-542",
+      "area": "outside",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Truma",
+      "booth_id": "206-207",
+      "area": "concourse",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Dometic",
+      "booth_id": "509",
+      "area": "outside",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Open Roads",
+      "booth_id": "213",
+      "area": "concourse",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "Good Sam",
+      "booth_id": "005",
+      "area": "rink",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    },
+    {
+      "name": "RV Help",
+      "booth_id": "325",
+      "area": "concourse",
+      "category": "Supplier",
+      "source": "https://www.largestrvshow.com/explore/booth-vendors/"
+    }
+  ]
+}

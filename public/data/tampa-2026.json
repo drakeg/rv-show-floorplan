@@ -1,0 +1,215 @@
+{
+  "event": {
+    "name": "Florida RV SuperShow 2026",
+    "label": "Historical 2026 \u00b7 partial verified directory \u00b7 map positions pending",
+    "updated": "2026-12-06",
+    "color": "#155b53",
+    "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+  },
+  "halls": [
+    {
+      "id": "expo-hall",
+      "name": "Expo Hall",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    },
+    {
+      "id": "east-midway",
+      "name": "East Midway",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "north-midway",
+      "name": "North Midway",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "south-midway",
+      "name": "South Midway",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "west-midway",
+      "name": "West Midway",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "lakeside-east",
+      "name": "Lakeside East",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "lakeside-south",
+      "name": "Lakeside South",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "special-events-center",
+      "name": "Special Events Center",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    },
+    {
+      "id": "midway",
+      "name": "Midway",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "equestrian",
+      "name": "Equestrian",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "outdoor"
+    },
+    {
+      "id": "supplier-building-a",
+      "name": "Supplier Building A",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    },
+    {
+      "id": "supplier-building-b",
+      "name": "Supplier Building B",
+      "width": 800,
+      "height": 500,
+      "image": "./maps/pending.svg",
+      "kind": "indoor"
+    }
+  ],
+  "booths": [],
+  "exhibitors": [
+    {
+      "name": "Newmar",
+      "booth_id": "115",
+      "area": "expo-hall",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Newmar",
+      "booth_id": "795",
+      "area": "north-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "480",
+      "area": "special-events-center",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "490",
+      "area": "special-events-center",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "830",
+      "area": "south-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "845",
+      "area": "south-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "870",
+      "area": "west-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "530",
+      "area": "midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Keystone RV",
+      "booth_id": "875",
+      "area": "midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Newell Coach",
+      "booth_id": "665",
+      "area": "east-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Prevost",
+      "booth_id": "100",
+      "area": "expo-hall",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Lance Camper",
+      "booth_id": "260",
+      "area": "lakeside-east",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "nuCamp RV",
+      "booth_id": "330",
+      "area": "lakeside-south",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "Noovo",
+      "booth_id": "900",
+      "area": "equestrian",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    },
+    {
+      "name": "KZ RV",
+      "booth_id": "750",
+      "area": "north-midway",
+      "category": "RV manufacturer",
+      "source": "https://www.frvta.org/wp-content/uploads/SuperShow_2026_web.pdf"
+    }
+  ]
+}
