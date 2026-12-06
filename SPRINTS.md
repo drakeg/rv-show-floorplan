@@ -12,3 +12,6 @@ MengTo iterate-until-verified: directory-first phone layout, explicit map/direct
 
 ## Sprint 2b — exhibition signage visual system
 Replaced generic card styling with flat editorial directory, numbered sections, organizer accent masthead and high contrast map markers. Build, five importer tests and seven Chromium tests passed at 390, 768, 1024 and 1440px. Visual screenshot review and hosted CI pending.
+
+## Sprint 2c — anti-template refinement
+Removed decorative branding and numbering; neutral map workspace, contextual booth details and permalink, documented DESIGN.md. Five importer and eight browser tests passed. Visual inspection and hosted checks pending.

@@ -1,0 +1,2 @@
+# RV show floorplan design contract
+This is an attendee utility, not a marketing landing page. The map and exhibitor index are the primary interface. Use white and cool neutral surfaces, organizer accent for navigation and booth identifiers, yellow only for selected locations. No invented logos, decorative section numbering, repeated uppercase labels, or promotional hero. Keep the mobile directory/map switch and direct booth links. Use real organizer assets only when authorized. Preserve keyboard access, readable contrast and reduced motion.
