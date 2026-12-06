@@ -40,3 +40,10 @@ Removed 2026 editions. PostgreSQL-backed admin login, sessions, event editor and
 
 ## Sprint 9 — token-free registration
 Remove the deployment setup-token requirement from browser and API registration. Preserve serialized first-account administrator assignment and standard roles for later registrations. CI and hosted verification pending.
+
+## Sprint 10 — visual floor plan builder (implementation)
+Acceptance: create/select event, edit event details and areas, place booths on a map or via coordinates, manage exhibitor assignments, preserve advanced JSON and existing API validation, publish through authenticated API, responsive layout and browser regression. Implementation in progress; CI and deployment verification pending.
+## Sprint 11 — graphical layout authoring
+Map image upload/storage, rectangular and polygon booth/area drawing, drag and resize, undo/redo, zoom/pan and keyboard placement. Preserve existing datasets and validate geometry.
+## Sprint 12 — organizer workflow
+Persistent drafts and preview, CSV import with validation, publication history, organizer-scoped roles and configurable branding. Add event duplication and archival.
