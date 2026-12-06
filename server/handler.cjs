@@ -1,3 +1,4 @@
+const validate=require('./validate.cjs');
 const {Pool}=require('pg');
 const {randomBytes,scryptSync,timingSafeEqual,createHash}=require('node:crypto');
 const fs=require('node:fs'),path=require('node:path');
@@ -20,6 +21,6 @@ if(route==='session')return send(res,auth?200:401,{authenticated:!!auth});
 if(route==='events'&&method==='GET'){const r=await p.query("SELECT id,payload FROM event_data ORDER BY CASE WHEN id='demo' THEN 0 ELSE 1 END,id");return send(res,200,r.rows.map(e=>({id:e.id,name:e.payload.event.name,dataset:'/api/v1/events/'+e.id})))}
 const m=route.match(/^events\/([a-z0-9-]+)(?:\/(exhibitors|areas|booths))?$/);
 if(m&&method==='GET'){const r=await p.query('SELECT payload FROM event_data WHERE id=$1',[m[1]]);if(!r.rows.length)return send(res,404,{error:'Event not found'});const d=r.rows[0].payload;return send(res,200,m[2]?d[m[2]==='areas'?'halls':m[2]]:d)}
-if(m&&!m[2]&&method==='PUT'){if(!auth)return send(res,401,{error:'Login required'});if(req.headers.origin&&new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'Origin rejected'});const d=await body(req);if(!d.event?.name||!Array.isArray(d.halls)||!Array.isArray(d.booths)||!Array.isArray(d.exhibitors))return send(res,400,{error:'Invalid event dataset'});await p.query('INSERT INTO event_data VALUES($1,$2) ON CONFLICT(id) DO UPDATE SET payload=excluded.payload',[m[1],JSON.stringify(d)]);return send(res,200,{ok:true})}
-return send(res,404,{error:'Not found'})}catch(e){console.error(e.message);return send(res,503,{error:'Service unavailable; check database configuration'})}}
+if(m&&!m[2]&&method==='PUT'){if(!auth)return send(res,401,{error:'Login required'});if(req.headers.origin&&new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'Origin rejected'});const d=await body(req);const error=validate(d);if(error)return send(res,400,{error});await p.query('INSERT INTO event_data VALUES($1,$2) ON CONFLICT(id) DO UPDATE SET payload=excluded.payload',[m[1],JSON.stringify(d)]);return send(res,200,{ok:true})}
+return send(res,404,{error:'Not found'})}catch(e){if(e instanceof SyntaxError)return send(res,400,{error:'Invalid JSON'});if(e.message==='Payload too large')return send(res,413,{error:e.message});console.error(e.message);return send(res,503,{error:'Service unavailable; check database configuration'})}}
 module.exports=handler;

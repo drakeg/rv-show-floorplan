@@ -33,3 +33,7 @@ Preserve zoom and directory scroll, restore per-area view, fit only on first rev
 
 ## Sprint 7
 Removed 2026 editions. PostgreSQL-backed admin login, sessions, event editor and read API implemented. Hosted database provisioning and security hardening pending.
+
+## Sprint 8 — API validation
+- Validate area hierarchy, polygon bounds, booth coordinates and exhibitor references before saving.
+- Return actionable validation errors and exercise the database API in CI.

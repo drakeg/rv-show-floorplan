@@ -27,3 +27,5 @@ Hosted: https://rv-show-floorplan.vercel.app. Self-hosted: `docker compose up -d
 ## Administration and API
 Open /admin.html. Set ADMIN_USERNAME and a unique ADMIN_PASSWORD (minimum 12 characters) before first startup. Bootstrap only creates missing users; it does not reset existing passwords. Docker uses persistent PostgreSQL; set DATABASE_URL to a compatible external PostgreSQL connection if preferred. For Vercel configure DATABASE_URL and bootstrap credentials in project settings before enabling administration. Do not commit secrets. Public visitor data remains available as a static fallback when the database is unavailable.
 Public GET /api/v1/events, /api/v1/events/{id}, /api/v1/events/{id}/exhibitors, /areas and /booths. Authenticated PUT /api/v1/events/{id} replaces an event dataset. Current editor is JSON-based; granular forms, scoped roles, API write tokens, validation and login rate limiting are follow-up work. Do not expose admin publicly until hardened.
+
+API integration: see [API documentation](docs/API.md).
