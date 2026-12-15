@@ -3,3 +3,5 @@
 
 
 Unreleased — visual event builder with map-based booth positioning, area and exhibitor forms, advanced JSON and explicit publication. Runtime validation pending.
+
+Unreleased — organizer draft undo/redo and centered map zoom/fit; CI verification pending.
