@@ -24,7 +24,7 @@
 <div class="builder-fields"><label>Event name<input id="event-name"></label><label>Event label<input id="event-label"></label></div>
 <button id="apply-event" type="button">Apply event details</button>
 <div class="builder-workspace">
-<div class="builder-canvas"><h3>Floor plan</h3><label>Area<select id="builder-area"></select></label><svg id="builder-map" aria-label="Floor plan placement canvas" viewBox="0 0 800 500"></svg><p>Click the map to position a new or selected booth. Apply booth to keep the position.</p></div>
+<div class="builder-canvas"><h3>Floor plan</h3><label>Area<select id="builder-area"></select></label><div class="builder-actions" role="group" aria-label="Map editing controls"><button id="builder-undo" type="button" disabled>Undo</button><button id="builder-redo" type="button" disabled>Redo</button><button id="builder-zoom-in" type="button" aria-label="Zoom in">+</button><button id="builder-zoom-out" type="button" aria-label="Zoom out">−</button><button id="builder-zoom-reset" type="button">Fit map</button></div><svg id="builder-map" aria-label="Floor plan placement canvas" viewBox="0 0 800 500"></svg><p>Click the map to position a new or selected booth. Apply booth to keep the position.</p></div>
 <div class="builder-inspector"><h3>Area properties</h3><button id="new-area" type="button">New area</button>
 <label>Area ID<input id="area-id"></label><label>Area name<input id="area-name"></label>
 <div class="builder-fields"><label>Width<input id="area-width" type="number" min="1"></label><label>Height<input id="area-height" type="number" min="1"></label></div>
