@@ -24,6 +24,15 @@ test('visual builder creates and publishes a new event without JSON editing',asy
  await page.locator('#builder-map').click({position:{x:100,y:80}});
  await page.locator('#apply-booth').click();
  await expect(page.locator('[data-booth="A1"]')).toBeVisible();
+ await page.locator('#builder-undo').click();
+ await expect(page.locator('[data-booth="A1"]')).toHaveCount(0);
+ await page.locator('#builder-redo').click();
+ await expect(page.locator('[data-booth="A1"]')).toBeVisible();
+ const originalView = await page.locator('#builder-map').getAttribute('viewBox');
+ await page.locator('#builder-zoom-in').click();
+ expect(await page.locator('#builder-map').getAttribute('viewBox')).not.toBe(originalView);
+ await page.locator('#builder-zoom-reset').click();
+ await expect(page.locator('#builder-map')).toHaveAttribute('viewBox',originalView);
  await page.locator('#exhibitor-name').fill('Fictional RV');
  await page.locator('#exhibitor-booth').selectOption('A1');
  await page.locator('#apply-exhibitor').click();
