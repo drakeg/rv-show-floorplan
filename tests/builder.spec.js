@@ -36,6 +36,8 @@ test('visual builder creates and publishes a new event without JSON editing',asy
  await page.locator('#exhibitor-name').fill('Fictional RV');
  await page.locator('#exhibitor-booth').selectOption('A1');
  await page.locator('#apply-exhibitor').click();
+ await page.locator('#builder-booth').selectOption('A1');
+ await expect(page.locator('#remove-booth')).toBeEnabled();
  await page.locator('#remove-booth').click();
  await expect(page.locator('#builder-status')).toContainText('Unassign exhibitors');
  await page.locator('#save').click();
