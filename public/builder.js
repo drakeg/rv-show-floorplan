@@ -2,6 +2,9 @@
 window.FloorplanBuilder = (() => {
   const el = id => document.getElementById(id);
   let draft, areaId, boothId, exhibitorIndex = -1, changed;
+  let undo=[], redo=[], last, zoom=1;
+  function historyButtons(){el('builder-undo').disabled=!undo.length;el('builder-redo').disabled=!redo.length;}
+  function restore(from,to){if(!from.length)return;to.push(structuredClone(draft));draft=from.pop();last=structuredClone(draft);if(!area())areaId=draft.halls[0]?.id;if(!booth()||booth().hall!==areaId)boothId=null;exhibitorIndex=-1;el('data').value=JSON.stringify(draft,null,2);changed?.();render();historyButtons();}
   const svgNS = 'http://www.w3.org/2000/svg';
   const area = () => draft.halls.find(h => h.id === areaId);
   const booth = () => draft.booths.find(b => b.id === boothId);
@@ -16,12 +19,12 @@ window.FloorplanBuilder = (() => {
     if(text !== undefined) node.textContent = text;
     return node;
   };
-  function sync() { el('data').value = JSON.stringify(draft,null,2); changed?.(); }
+  function sync() { undo.push(last);if(undo.length>50)undo.shift();redo=[];last=structuredClone(draft);historyButtons();el('data').value = JSON.stringify(draft,null,2); changed?.(); }
   function renderMap() {
     const canvas = el('builder-map'), h = area();
     canvas.replaceChildren();
     if(!h) { canvas.setAttribute('viewBox','0 0 800 500'); return; }
-    canvas.setAttribute('viewBox',`0 0 ${h.width} ${h.height}`);
+    canvas.setAttribute('viewBox',`${(h.width-h.width/zoom)/2} ${(h.height-h.height/zoom)/2} ${h.width/zoom} ${h.height/zoom}`);
     canvas.append(svg('rect',{width:h.width,height:h.height,fill:'#f1f3f2'}));
     // Only ordinary HTTP(S) and relative image references are allowed in the preview.
     try { const url = new URL(h.image,location.href); if(['http:','https:'].includes(url.protocol)) canvas.append(svg('image',{href:url.href,width:h.width,height:h.height,preserveAspectRatio:'none','pointer-events':'none'})); } catch {}
@@ -53,12 +56,17 @@ window.FloorplanBuilder = (() => {
     el('remove-area').disabled=!h;el('remove-booth').disabled=!b;el('remove-exhibitor').disabled=!e;
     renderMap();
   }
-  function load(data,onChange){draft=structuredClone(data);changed=onChange;areaId=draft.halls[0]?.id;boothId=null;exhibitorIndex=-1;render();}
+  function load(data,onChange){draft=structuredClone(data);changed=onChange;areaId=draft.halls[0]?.id;boothId=null;exhibitorIndex=-1;undo=[];redo=[];last=structuredClone(draft);zoom=1;historyButtons();render();}
   function action(id,fn){el(id).addEventListener('click',()=>{try{fn();el('builder-status').textContent='';}catch(err){el('builder-status').textContent=err.message;}});}
   const required = (id,label) => {const v=el(id).value.trim();if(!v)throw Error(label+' is required');return v;};
   function number(id){const v=el(id).value;if(v.trim()===''||!Number.isFinite(Number(v)))throw Error('Enter valid coordinates and dimensions');return Number(v);}
   function init(){
-    el('builder-area').onchange=()=>{areaId=el('builder-area').value;boothId=null;render();};
+    action('builder-undo',()=>restore(undo,redo));
+    action('builder-redo',()=>restore(redo,undo));
+    action('builder-zoom-in',()=>{zoom=Math.min(4,zoom*1.25);renderMap();});
+    action('builder-zoom-out',()=>{zoom=Math.max(1,zoom/1.25);renderMap();});
+    action('builder-zoom-reset',()=>{zoom=1;renderMap();});
+    el('builder-area').onchange=()=>{areaId=el('builder-area').value;boothId=null;zoom=1;render();};
     el('builder-booth').onchange=()=>{boothId=el('builder-booth').value||null;render();};
     el('builder-exhibitor').onchange=()=>{exhibitorIndex=Number(el('builder-exhibitor').value);render();};
     action('apply-event',()=>{draft.event.name=required('event-name','Event name');draft.event.label=el('event-label').value;sync();});

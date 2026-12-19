@@ -47,3 +47,6 @@ Acceptance: create/select event, edit event details and areas, place booths on a
 Map image upload/storage, rectangular and polygon booth/area drawing, drag and resize, undo/redo, zoom/pan and keyboard placement. Preserve existing datasets and validate geometry.
 ## Sprint 12 — organizer workflow
 Persistent drafts and preview, CSV import with validation, publication history, organizer-scoped roles and configurable branding. Add event duplication and archival.
+
+### Sprint 11 — editor foundation
+Added bounded draft undo/redo and centered zoom/fit controls, with browser regression assertions. History is session-local and resets on dataset load. CI verification pending. Remaining: pan, image upload, shape drawing, dragging and resizing.
